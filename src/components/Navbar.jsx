@@ -1,10 +1,8 @@
-import React from "react";
-
 const Navbar = () => {
   return (
-    <nav className="navbar bg-primary">
-      <div className="container">
-        <span className="navbar-brand mb-0 h1 text-center">Práctica de React</span>
+    <nav className="bg-blue-600 py-4">
+      <div className="max-w-5xl mx-auto text-center">
+        <span className="text-white text-xl font-semibold">Práctica de React con Tailwind</span>
       </div>
     </nav>
   );

@@ -60,8 +60,8 @@ const FormularioColor = () => {
 
   return (
     <>
-      <div className="card p-4 mb-4">
-        <h4>Paleta de colores</h4>
+      <div className="border border-gray-700 rounded-lg p-6 mb-6 bg-gray-900">
+        <h4 className="text-xl mb-4">Paleta de colores</h4>
 
         <form onSubmit={handleSubmit}>
           <input
@@ -70,9 +70,10 @@ const FormularioColor = () => {
             placeholder="Ingrese un color"
             value={color}
             onChange={(e) => setColor(e.target.value)}
+             className="w-full px-3 py-2 mb-4 bg-gray-800 border border-blue-500 rounded text-white focus:outline-none focus:ring-2 focus:ring-blue-500"
           />
 
-          <button className="btn btn-primary">
+          <button  className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded">
             Guardar
           </button>
         </form>
